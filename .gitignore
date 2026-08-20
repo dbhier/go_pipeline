@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large reference/data files kept locally, not versioned
+data/
+proteinatlas_flat.tsv
+hgnc_complete_set.csv
+hgnc_complete_set.xlsx
+
+# Generated per-gene outputs (regenerable from the pipeline scripts)
+*_dendrogram.png
+*_dendrogram_explanation.txt
+axon_protein_classes.png
+*.png
